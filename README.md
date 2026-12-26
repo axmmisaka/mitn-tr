@@ -18,3 +18,12 @@ Nevertheless, Anthropic has long indulged in rather less savoury (indeed, frankl
 An old Chinese saying puts the matter with admirable economy: one may not lift the bowl to eat, only to set it down and curse the host. As MITNC-1.1 has wisely turned its attention from named entities to actual conduct, it is only proper that the same exclusions be extended to any party that fearmongers, shuts out the very communities from whose labours it learns, and turns a tidy profit from the users it restricts.
 
 The Reciprocity Addendum is issued as a supplement to MITNC-1.1, or any other licence providing compatible exclusion and rights-reservation mechanisms. Where expressly incorporated, the two shall be construed as one single and indivisible licence.
+
+# Acknowledgement
+
+This licence acknowledges the following communities:
+
+- USCardForum
+- [linux.do](linux.do)
+- HackerNews
+- r/LocalLLaMA
